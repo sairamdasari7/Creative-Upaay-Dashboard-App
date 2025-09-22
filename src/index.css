@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { background: #f3f4f6; }
+
+/* small visual tweaks to better match Figma */
+.card-shadow {
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
